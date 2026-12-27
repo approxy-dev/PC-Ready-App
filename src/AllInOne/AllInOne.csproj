@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>PCReady</AssemblyName>
+    <RootNamespace>AllInOne</RootNamespace>
+    <AssemblyTitle>PCReady</AssemblyTitle>
+    <AssemblyProduct>PCReady — Fresh PC. Ready Faster</AssemblyProduct>
+    <Product>PCReady — Fresh PC. Ready Faster</Product>
+    <Company>Approxy</Company>
+    <Authors>Approxy</Authors>
+    <Copyright>Copyright © 2026 Approxy</Copyright>
+    <Version>1.10.0</Version>
+    <AssemblyVersion>1.10.0.0</AssemblyVersion>
+    <FileVersion>1.10.0.0</FileVersion>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\PCReady.ico</ApplicationIcon>
+    <Win32Icon>Assets\PCReady.ico</Win32Icon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="8.0.1" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="app_catalog.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\Icons\*.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\PCReady.png" />
+    <Resource Include="Assets\PCReady.ico" />
+  </ItemGroup>
+
+</Project>

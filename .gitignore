@@ -1,0 +1,49 @@
+﻿# Build outputs
+**/bin/
+**/obj/
+**/out/
+*.user
+*.suo
+.vs/
+
+# Logs & local app data caches (dev)
+logs/
+**/logs/
+
+# Icon gen staging / scratch
+temp_icons/
+.pytest_cache/
+__pycache__/
+nul
+
+# Legacy / duplicate copies
+allinone  final/
+allinone  final/**
+py script/__pycache__/
+
+# Local overrides
+appsettings.local.json
+*.local.json
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Distributable artifacts (generated)
+dist/
+installer/output/
+
+# Packages
+*.nupkg
+*.zip
+
+# Internal planning notes / scratch (do not publish)
+hi.txt
+PCReady Website - Project Details.txt
+Project details.txt
+fix.py
+fix2.py
+fix3.py
+tmp_*.ps1
+tmp_*.cs

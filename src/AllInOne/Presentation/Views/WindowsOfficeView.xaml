@@ -1,0 +1,294 @@
+﻿<UserControl x:Class="AllInOne.Presentation.Views.WindowsOfficeView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:office="clr-namespace:AllInOne.Domain.Office"
+             xmlns:win="clr-namespace:AllInOne.Domain.Windows">
+
+    <UserControl.Resources>
+        <Style x:Key="TabHeaderStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="{DynamicResource TextSecondaryBrush}"/>
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding IsSelected, RelativeSource={RelativeSource AncestorType=TabItem}}" Value="True">
+                    <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0" Margin="0,0,0,16">
+            <TextBlock Text="Windows / Office" FontSize="28" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" Margin="0,0,0,4"/>
+            <TextBlock FontSize="13" Foreground="{DynamicResource TextSecondaryBrush}" TextWrapping="Wrap">
+                Genuine installation media from Microsoft via <Hyperlink NavigateUri="https://massgrave.dev/genuine-installation-media" RequestNavigate="OnHyperlinkNavigate">massgrave.dev</Hyperlink>
+                â€” Office ProPlus (2013â€“2024 + Microsoft 365, en-US) &amp; Windows (11/10/LTSC/ARM/Server/legacy). Slow? Use IDM/FDM.
+            </TextBlock>
+        </StackPanel>
+
+        <TabControl Grid.Row="1" Background="Transparent" BorderThickness="0">
+            <!-- OFFICE TAB -->
+            <TabItem Header="Office â€” ProPlus (en-US)">
+                <TabItem.HeaderTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal" Margin="4,2">
+                            <TextBlock Text="&#xE77B;" FontFamily="Segoe MDL2 Assets" Margin="0,0,6,0" VerticalAlignment="Center"/>
+                            <TextBlock Text="Office â€” ProPlus (en-US)" Style="{StaticResource TabHeaderStyle}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </TabItem.HeaderTemplate>
+                <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="0,16,0,0">
+                    <StackPanel>
+                        <!-- Info card -->
+                        <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="10" Padding="16" Margin="0,0,0,16">
+                            <StackPanel>
+                                <TextBlock FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" Text="How it works"/>
+                                <TextBlock FontSize="11.5" Foreground="{DynamicResource TextSecondaryBrush}" TextWrapping="Wrap" Margin="0,6,0,0" LineHeight="18">
+                                    All links are original Microsoft Retail, Current channel, language <Run FontWeight="SemiBold" Text="en-us"/> only. Online installer downloads latest version (arch-specific). Offline .img contains both x32+x64 but is 5â€“6 months old and needs updates after install.
+                                    Office 2013 offline cannot be updated â€” use Online. If installation fails, run <Run FontFamily="Consolas" Text="OfficeScrubber.cmd (Scrub ALL)"/> from OfficeScrubber_14.zip then retry Offline. On ARM64 prefer Offline. Sanctioned regions may need WARP VPN.
+                                </TextBlock>
+                            </StackPanel>
+                        </Border>
+
+                        <ItemsControl ItemsSource="{Binding OfficeVariants}">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <WrapPanel Orientation="Horizontal"/>
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate DataType="{x:Type office:OfficeProPlusVariant}">
+                                    <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="10" Padding="16" Margin="0,0,16,16" Width="360" MinHeight="190">
+                                        <Grid>
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="Auto"/>
+                                                <RowDefinition Height="Auto"/>
+                                                <RowDefinition Height="*"/>
+                                                <RowDefinition Height="Auto"/>
+                                            </Grid.RowDefinitions>
+                                            <!-- Title -->
+                                            <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,8">
+                                                <Border Width="36" Height="36" CornerRadius="8" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" Margin="0,0,10,0" VerticalAlignment="Center">
+                                                    <TextBlock Text="&#xE77B;" FontFamily="Segoe MDL2 Assets" FontSize="16" Foreground="{DynamicResource TextPrimaryBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" Opacity="0.85"/>
+                                                </Border>
+                                                <StackPanel VerticalAlignment="Center">
+                                                    <TextBlock Text="{Binding DisplayName}" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}"/>
+                                                    <StackPanel Orientation="Horizontal">
+                                                        <Border Background="{DynamicResource HoverBrush}" CornerRadius="4" Padding="6,1" Margin="0,2,6,0">
+                                                            <TextBlock Text="{Binding Version}" FontSize="9" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                                                        </Border>
+                                                        <Border Background="{DynamicResource ActiveNavBrush}" CornerRadius="4" Padding="6,1" Margin="0,2,0,0">
+                                                            <TextBlock Text="EN-US" FontSize="9" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                                                        </Border>
+                                                    </StackPanel>
+                                                </StackPanel>
+                                            </StackPanel>
+                                            <TextBlock Grid.Row="1" FontSize="11" Foreground="{DynamicResource TextSecondaryBrush}" TextWrapping="Wrap" Margin="0,0,0,10">
+                                                <Run Text="Apps: "/><Run Text="{Binding IncludedAppsDisplay, Mode=OneWay}" />
+                                            </TextBlock>
+                                            <StackPanel Grid.Row="2" Margin="0,0,0,8">
+                                                <TextBlock Text="{Binding ProductId}" FontSize="9" Foreground="{DynamicResource TextSecondaryBrush}" Opacity="0.7" FontFamily="Consolas"/>
+                                            </StackPanel>
+                                            <!-- Buttons -->
+                                            <UniformGrid Grid.Row="3" Columns="3" Rows="1">
+                                                <Button Content="Online x64"
+                                                        Command="{Binding DataContext.DownloadOfficeCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                        CommandParameter="{Binding OnlineX64Url}"
+                                                        Style="{StaticResource PrimaryButtonStyle}" Padding="8,6" FontSize="11" Margin="0,0,6,0"/>
+                                                <Button Content="Online x32"
+                                                        Command="{Binding DataContext.DownloadOfficeCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                        CommandParameter="{Binding OnlineX86Url}"
+                                                        Style="{StaticResource SecondaryButtonStyle}" Padding="8,6" FontSize="11" Margin="0,0,6,0"/>
+                                                <Button Content="Offline .img"
+                                                        Command="{Binding DataContext.DownloadOfficeCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                        CommandParameter="{Binding OfflineUrl}"
+                                                        Padding="8,6" FontSize="11">
+                                                    <Button.Style>
+                                                        <Style TargetType="Button" BasedOn="{StaticResource SecondaryButtonStyle}">
+                                                            <Style.Triggers>
+                                                                <DataTrigger Binding="{Binding HasOffline}" Value="False">
+                                                                    <Setter Property="IsEnabled" Value="False"/>
+                                                                    <Setter Property="ToolTip" Value="2013 Offline cannot be updated â€” use Online"/>
+                                                                </DataTrigger>
+                                                            </Style.Triggers>
+                                                        </Style>
+                                                    </Button.Style>
+                                                </Button>
+                                            </UniformGrid>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+
+            <!-- WINDOWS TAB -->
+            <TabItem Header="Windows">
+                <TabItem.HeaderTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal" Margin="4,2">
+                            <TextBlock Text="&#xE770;" FontFamily="Segoe MDL2 Assets" Margin="0,0,6,0" VerticalAlignment="Center"/>
+                            <TextBlock Text="Windows" Style="{StaticResource TabHeaderStyle}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </TabItem.HeaderTemplate>
+                <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="0,16,0,0">
+                    <StackPanel>
+                        <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="10" Padding="16" Margin="0,0,0,16">
+                            <TextBlock FontSize="11.5" Foreground="{DynamicResource TextSecondaryBrush}" TextWrapping="Wrap" LineHeight="18">
+                                All download links below are <Run FontWeight="SemiBold" Text="Pro only"/> â€” single direct ISO per version, x64 (XP x86), en-US, N/KN excluded. All genuine Microsoft files. Verify SHA256 via 7-Zip &amp; checksums at files.rg-adguard.net / MVS. Slow? Use IDM/FDM or WARP VPN. 1-row horizontal scroll to keep Office 2-row tidy.
+                            </TextBlock>
+                        </Border>
+                        <ItemsControl ItemsSource="{Binding WindowsVariants}">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <WrapPanel Orientation="Horizontal"/>
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate DataType="{x:Type win:WindowsMediaVariant}">
+                                    <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="10" Padding="16" Margin="0,0,16,0" Width="360" MinHeight="160">
+                                        <StackPanel>
+                                            <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                                                <Border Width="32" Height="32" CornerRadius="8" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" Margin="0,0,10,0">
+                                                    <TextBlock Text="{Binding IconGlyph}" FontFamily="Segoe MDL2 Assets" FontSize="16" Foreground="{DynamicResource TextPrimaryBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" Opacity="0.8"/>
+                                                </Border>
+                                                <StackPanel VerticalAlignment="Center">
+                                                    <TextBlock Text="{Binding Name}" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}"/>
+                                                    <StackPanel Orientation="Horizontal">
+                                                        <Border Background="{DynamicResource HoverBrush}" CornerRadius="4" Padding="6,1" Margin="0,2,6,0">
+                                                            <TextBlock Text="Pro" FontSize="9" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                                                        </Border>
+                                                        <Border Background="{DynamicResource ActiveNavBrush}" CornerRadius="4" Padding="6,1" Margin="0,2,6,0">
+                                                            <TextBlock Text="{Binding Arch}" FontSize="9" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                                                        </Border>
+                                                        <Border Background="{DynamicResource HoverBrush}" CornerRadius="4" Padding="6,1" Margin="0,2,0,0">
+                                                            <TextBlock Text="EN-US" FontSize="9" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                                                        </Border>
+                                                    </StackPanel>
+                                                </StackPanel>
+                                            </StackPanel>
+                                            <TextBlock Text="{Binding Description}" FontSize="11" Foreground="{DynamicResource TextSecondaryBrush}" TextWrapping="Wrap" Margin="0,0,0,10"/>
+                                            <TextBlock FontSize="9" Foreground="{DynamicResource TextSecondaryBrush}" Opacity="0.6" FontFamily="Consolas" Text="{Binding MassgravePath}" Margin="0,0,0,10"/>
+                                            <UniformGrid Columns="3" Rows="1">
+                                                <Button Content="Direct x64" Tag="Direct"
+                                                        Command="{Binding DataContext.DownloadWindowsDirectCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                        CommandParameter="{Binding}"
+                                                        Padding="8,6" FontSize="11" Margin="0,0,6,0">
+                                                    <Button.Style>
+                                                        <Style TargetType="Button" BasedOn="{StaticResource PrimaryButtonStyle}">
+                                                            <Style.Triggers>
+                                                                <DataTrigger Binding="{Binding IsResolving}" Value="True">
+                                                                    <Setter Property="IsEnabled" Value="False"/>
+                                                                    <Setter Property="Content" Value="Resolvingâ€¦"/>
+                                                                </DataTrigger>
+                                                            </Style.Triggers>
+                                                        </Style>
+                                                    </Button.Style>
+                                                </Button>
+                                                <Button Content="Copy Direct" Command="{Binding DataContext.CopyWindowsDirectLinkCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}" Style="{StaticResource SecondaryButtonStyle}" Padding="8,6" FontSize="11" Margin="0,0,6,0"/>
+                                                <Button Content="Open Page" Command="{Binding DataContext.OpenWindowsLinkCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}" Style="{StaticResource SecondaryButtonStyle}" Padding="8,6" FontSize="11"/>
+                                            </UniformGrid>
+                                        </StackPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+
+            <!-- IDM TAB -->
+            <TabItem Header="Download Manager">
+                <TabItem.HeaderTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal" Margin="4,2">
+                            <TextBlock Text="&#xE896;" FontFamily="Segoe MDL2 Assets" Margin="0,0,6,0" VerticalAlignment="Center"/>
+                            <TextBlock Text="Download Manager" Style="{StaticResource TabHeaderStyle}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </TabItem.HeaderTemplate>
+                <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="0,16,0,0">
+                    <StackPanel>
+                        <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="10" Padding="16" Margin="0,0,0,16">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Width="40" Height="40" CornerRadius="8" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" Margin="0,0,14,0">
+                                    <TextBlock Text="&#xE896;" FontFamily="Segoe MDL2 Assets" FontSize="18" Foreground="{DynamicResource TextPrimaryBrush}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                    <TextBlock Text="Internet Download Manager (IDM)" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}"/>
+                                    <TextBlock FontSize="11" Foreground="{DynamicResource TextSecondaryBrush}" TextWrapping="Wrap" Margin="0,2,0,0">
+                                        <Run Text="Recommended for large Office .img (3â€“5 GiB). We suggest FDM/IDM per massgrave. "/>
+                                        <Run Text="Status: "/>
+                                        <Run>
+                                            <Run.Style>
+                                                <Style TargetType="Run">
+                                                    <Setter Property="Text" Value="Not installed"/>
+                                                    <Style.Triggers>
+                                                        <DataTrigger Binding="{Binding IsIDMInstalled}" Value="True">
+                                                            <Setter Property="Text" Value="Installed âœ“"/>
+                                                        </DataTrigger>
+                                                    </Style.Triggers>
+                                                </Style>
+                                            </Run.Style>
+                                        </Run>
+                                    </TextBlock>
+                                </StackPanel>
+                                <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                                    <Button Content="Refresh" Command="{Binding RefreshIDMCommand}" Style="{StaticResource SecondaryButtonStyle}" Padding="10,6" FontSize="11" Margin="0,0,8,0"/>
+                                    <Button Content="Install IDM" Command="{Binding InstallIDMCommand}" Padding="12,6" FontSize="11">
+                                        <Button.Style>
+                                            <Style TargetType="Button" BasedOn="{StaticResource PrimaryButtonStyle}">
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding IsIDMInstalled}" Value="True">
+                                                        <Setter Property="IsEnabled" Value="False"/>
+                                                        <Setter Property="Content" Value="Installed âœ“"/>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </Button.Style>
+                                    </Button>
+                                </StackPanel>
+                            </Grid>
+                        </Border>
+<Border Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="8" Padding="12" Margin="0,0,0,8">
+                            <TextBlock FontSize="11" Foreground="{DynamicResource TextSecondaryBrush}" TextWrapping="Wrap">
+                                When IDM is installed, Office downloads will be sent to IDM automatically (via /d). Otherwise PCReady uses its built-in HTTPS downloader with progress, retry, and disk-space checks. Slow? Try WARP VPN.
+                            </TextBlock>
+                        </Border>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+        </TabControl>
+
+        <!-- Status Bar -->
+        <Border Grid.Row="2" Background="{DynamicResource SidebarBrush}" BorderBrush="{DynamicResource DividerBrush}" BorderThickness="0,1,0,0" Padding="16,8" Margin="-24,16,-24,-24">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="{Binding StatusMessage}" FontSize="11" Foreground="{DynamicResource TextSecondaryBrush}" TextWrapping="Wrap" VerticalAlignment="Center"/>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Visibility="{Binding IsDownloading, Converter={StaticResource BoolToVis}}">
+                    <ProgressBar IsIndeterminate="False" Maximum="100" Value="{Binding DownloadProgress}" Width="140" Height="6" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                    <TextBlock Text="{Binding CurrentDownloadFile}" FontSize="10" Foreground="{DynamicResource TextSecondaryBrush}" VerticalAlignment="Center" MaxWidth="220" TextTrimming="CharacterEllipsis"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>
+

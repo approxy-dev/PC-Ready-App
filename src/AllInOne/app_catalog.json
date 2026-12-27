@@ -1,0 +1,1464 @@
+{
+    "categories":  {
+                       "Browsers":  [
+                                        {
+                                            "name":  "Google Chrome",
+                                            "id":  "Google.Chrome",
+                                            "iconDomain":  "google.com"
+                                        },
+                                        {
+                                            "name":  "Mozilla Firefox",
+                                            "id":  "Mozilla.Firefox",
+                                            "iconDomain":  "mozilla.org"
+                                        },
+                                        {
+                                            "name":  "Microsoft Edge",
+                                            "id":  "Microsoft.Edge",
+                                            "iconDomain":  "microsoft.com"
+                                        },
+                                        {
+                                            "name":  "Brave Browser",
+                                            "id":  "Brave.Brave",
+                                            "iconDomain":  "brave.com"
+                                        },
+                                        {
+                                            "name":  "Opera",
+                                            "id":  "Opera.Opera",
+                                            "iconDomain":  "opera.com"
+                                        },
+                                        {
+                                            "name":  "Tor Browser",
+                                            "id":  "TorProject.TorBrowser",
+                                            "iconDomain":  "torproject.org"
+                                        },
+                                        {
+                                            "name":  "Vivaldi",
+                                            "id":  "Vivaldi.Vivaldi",
+                                            "iconDomain":  "vivaldi.com"
+                                        },
+                                        {
+                                            "name":  "Waterfox",
+                                            "id":  "Waterfox.Waterfox",
+                                            "iconDomain":  "waterfox.net"
+                                        },
+                                        {
+                                            "name":  "LibreWolf",
+                                            "id":  "LibreWolf.LibreWolf",
+                                            "iconDomain":  "librewolf.net"
+                                        },
+                                        {
+                                            "name":  "Ungoogled Chromium",
+                                            "id":  "eloston.ungoogled-chromium",
+                                            "iconDomain":  "ungoogled-software.github.io"
+                                        },
+                                        {
+                                            "name":  "Arc Browser",
+                                            "id":  "TheBrowserCompany.Arc",
+                                            "iconDomain":  "arc.net"
+                                        },
+                                        {
+                                            "name":  "Zen Browser",
+                                            "id":  "Zen-Team.Zen-Browser",
+                                            "iconDomain":  "zen-browser.app"
+                                        },
+                                        {
+                                            "name":  "qutebrowser",
+                                            "id":  "qutebrowser.qutebrowser",
+                                            "iconDomain":  "qutebrowser.org"
+                                        }
+                                    ],
+                       "Communication":  [
+                                             {
+                                                 "name":  "Discord",
+                                                 "id":  "Discord.Discord",
+                                                 "iconDomain":  "discord.com"
+                                             },
+                                             {
+                                                 "name":  "Telegram Desktop",
+                                                 "id":  "Telegram.TelegramDesktop",
+                                                 "iconDomain":  "telegram.org"
+                                             },
+                                             {
+                                                 "name":  "Signal",
+                                                 "id":  "OpenWhisperSystems.Signal",
+                                                 "iconDomain":  "signal.org"
+                                             },
+                                             {
+                                                 "name":  "Slack",
+                                                 "id":  "SlackTechnologies.Slack",
+                                                 "iconDomain":  "slack.com"
+                                             },
+                                             {
+                                                 "name":  "Microsoft Teams",
+                                                 "id":  "Microsoft.Teams",
+                                                 "iconDomain":  "microsoft.com"
+                                             },
+                                             {
+                                                 "name":  "Zoom",
+                                                 "id":  "Zoom.Zoom",
+                                                 "iconDomain":  "zoom.us"
+                                             },
+                                             {
+                                                 "name":  "Microsoft Teams Classic",
+                                                 "id":  "Microsoft.Teams.Classic",
+                                                 "iconDomain":  "microsoft.com"
+                                             },
+                                             {
+                                                 "name":  "WeChat",
+                                                 "id":  "Tencent.WeChat",
+                                                 "iconDomain":  "wechat.com"
+                                             },
+                                             {
+                                                 "name":  "Element",
+                                                 "id":  "Element.Element",
+                                                 "iconDomain":  "element.io"
+                                             },
+                                             {
+                                                 "name":  "Thunderbird",
+                                                 "id":  "Mozilla.Thunderbird",
+                                                 "iconDomain":  "thunderbird.net"
+                                             },
+                                             {
+                                                 "name":  "Mattermost",
+                                                 "id":  "Mattermost.MattermostDesktop",
+                                                 "iconDomain":  "mattermost.com"
+                                             }
+                                         ],
+                       "Media Players":  [
+                                             {
+                                                 "name":  "VLC Media Player",
+                                                 "id":  "VideoLAN.VLC",
+                                                 "iconDomain":  "videolan.org"
+                                             },
+                                             {
+                                                 "name":  "Spotify",
+                                                 "id":  "Spotify.Spotify",
+                                                 "iconDomain":  "spotify.com"
+                                             },
+                                             {
+                                                 "name":  "iTunes",
+                                                 "id":  "Apple.iTunes",
+                                                 "iconDomain":  "apple.com"
+                                             },
+                                             {
+                                                 "name":  "foobar2000",
+                                                 "id":  "PeterPawlowski.foobar2000",
+                                                 "iconDomain":  "foobar2000.org"
+                                             },
+                                             {
+                                                 "name":  "MPC-HC",
+                                                 "id":  "clsid2.mpc-hc",
+                                                 "iconDomain":  "mpc-hc.org"
+                                             },
+                                             {
+                                                 "name":  "PotPlayer",
+                                                 "id":  "Daum.PotPlayer",
+                                                 "iconDomain":  "potplayer.daum.net"
+                                             },
+                                             {
+                                                 "name":  "AIMP",
+                                                 "id":  "AIMP.AIMP",
+                                                 "iconDomain":  "aimp.ru"
+                                             },
+                                             {
+                                                 "name":  "Kodi",
+                                                 "id":  "XBMCFoundation.Kodi",
+                                                 "iconDomain":  "kodi.tv"
+                                             },
+                                             {
+                                                 "name":  "Plex",
+                                                 "id":  "Plex.Plex",
+                                                 "iconDomain":  "plex.tv"
+                                             },
+                                             {
+                                                 "name":  "mpv",
+                                                 "id":  "mpv.net",
+                                                 "iconDomain":  "mpv.io"
+                                             },
+                                             {
+                                                 "name":  "Media Player Classic BE",
+                                                 "id":  "MPC-BE.MPC-BE",
+                                                 "iconDomain":  "sourceforge.net"
+                                             }
+                                         ],
+                       "Content Creation":  [
+                                                {
+                                                    "name":  "OBS Studio",
+                                                    "id":  "OBSProject.OBSStudio",
+                                                    "iconDomain":  "obsproject.com"
+                                                },
+                                                {
+                                                    "name":  "HandBrake",
+                                                    "id":  "HandBrake.HandBrake",
+                                                    "iconDomain":  "handbrake.fr"
+                                                },
+                                                {
+                                                    "name":  "Audacity",
+                                                    "id":  "Audacity.Audacity",
+                                                    "iconDomain":  "audacityteam.org"
+                                                },
+                                                {
+                                                    "name":  "Blender",
+                                                    "id":  "BlenderFoundation.Blender",
+                                                    "iconDomain":  "blender.org"
+                                                },
+                                                {
+                                                    "name":  "GIMP",
+                                                    "id":  "GIMP.GIMP",
+                                                    "iconDomain":  "gimp.org"
+                                                },
+                                                {
+                                                    "name":  "Krita",
+                                                    "id":  "KDE.Krita",
+                                                    "iconDomain":  "krita.org"
+                                                },
+                                                {
+                                                    "name":  "Inkscape",
+                                                    "id":  "Inkscape.Inkscape",
+                                                    "iconDomain":  "inkscape.org"
+                                                },
+                                                {
+                                                    "name":  "Paint.NET",
+                                                    "id":  "dotPDN.PaintDotNet",
+                                                    "iconDomain":  "getpaint.net"
+                                                },
+                                                {
+                                                    "name":  "ShareX",
+                                                    "id":  "ShareX.ShareX",
+                                                    "iconDomain":  "getsharex.com"
+                                                },
+                                                {
+                                                    "name":  "Greenshot",
+                                                    "id":  "Greenshot.Greenshot",
+                                                    "iconDomain":  "getgreenshot.org"
+                                                },
+                                                {
+                                                    "name":  "Shotcut",
+                                                    "id":  "Meltytech.Shotcut",
+                                                    "iconDomain":  "shotcut.org"
+                                                },
+                                                {
+                                                    "name":  "Kdenlive",
+                                                    "id":  "KDE.Kdenlive",
+                                                    "iconDomain":  "kdenlive.org"
+                                                },
+                                                {
+                                                    "name":  "Lightworks",
+                                                    "id":  "LWKS.Lightworks",
+                                                    "iconDomain":  "lwks.com"
+                                                },
+                                                {
+                                                    "name":  "Natron",
+                                                    "id":  "Natron.Natron",
+                                                    "iconDomain":  "natrongithub.github.io"
+                                                },
+                                                {
+                                                    "name":  "Figma Desktop",
+                                                    "id":  "Figma.Figma",
+                                                    "iconDomain":  "figma.com"
+                                                },
+                                                {
+                                                    "name":  "REAPER",
+                                                    "id":  "Cockos.REAPER",
+                                                    "iconDomain":  "reaper.fm"
+                                                }
+                                            ],
+                       "Development":  [
+                                           {
+                                               "name":  "Visual Studio Code",
+                                               "id":  "Microsoft.VisualStudioCode",
+                                               "iconDomain":  "code.visualstudio.com"
+                                           },
+                                           {
+                                               "name":  "Visual Studio Community 2022",
+                                               "id":  "Microsoft.VisualStudio.2022.Community",
+                                               "iconDomain":  "visualstudio.microsoft.com"
+                                           },
+                                           {
+                                               "name":  "Visual Studio Build Tools 2022",
+                                               "id":  "Microsoft.VisualStudio.2022.BuildTools",
+                                               "iconDomain":  "visualstudio.microsoft.com"
+                                           },
+                                           {
+                                               "name":  "IntelliJ IDEA Community",
+                                               "id":  "JetBrains.IntelliJIDEA.Community",
+                                               "iconDomain":  "jetbrains.com"
+                                           },
+                                           {
+                                               "name":  "PyCharm Community",
+                                               "id":  "JetBrains.PyCharm.Community",
+                                               "iconDomain":  "jetbrains.com"
+                                           },
+                                           {
+                                               "name":  "WebStorm",
+                                               "id":  "JetBrains.WebStorm",
+                                               "iconDomain":  "jetbrains.com"
+                                           },
+                                           {
+                                               "name":  "Sublime Text 4",
+                                               "id":  "SublimeHQ.SublimeText.4",
+                                               "iconDomain":  "sublimetext.com"
+                                           },
+                                           {
+                                               "name":  "Git",
+                                               "id":  "Git.Git",
+                                               "iconDomain":  "git-scm.com"
+                                           },
+                                           {
+                                               "name":  "GitHub Desktop",
+                                               "id":  "GitHub.GitHubDesktop",
+                                               "iconDomain":  "desktop.github.com"
+                                           },
+                                           {
+                                               "name":  "Node.js LTS",
+                                               "id":  "OpenJS.NodeJS.LTS",
+                                               "iconDomain":  "nodejs.org"
+                                           },
+                                           {
+                                               "name":  "Python 3.13",
+                                               "id":  "Python.Python.3.13",
+                                               "iconDomain":  "python.org"
+                                           },
+                                           {
+                                               "name":  "PowerShell",
+                                               "id":  "Microsoft.PowerShell",
+                                               "iconDomain":  "microsoft.com"
+                                           },
+                                           {
+                                               "name":  "Docker Desktop",
+                                               "id":  "Docker.DockerDesktop",
+                                               "iconDomain":  "docker.com"
+                                           },
+                                           {
+                                               "name":  "Windows Terminal",
+                                               "id":  "Microsoft.WindowsTerminal",
+                                               "iconDomain":  "microsoft.com"
+                                           },
+                                           {
+                                               "name":  "Postman",
+                                               "id":  "Postman.Postman",
+                                               "iconDomain":  "postman.com"
+                                           },
+                                           {
+                                               "name":  "Insomnia",
+                                               "id":  "Insomnia.Insomnia",
+                                               "iconDomain":  "insomnia.rest"
+                                           },
+                                           {
+                                               "name":  "PuTTY",
+                                               "id":  "PuTTY.PuTTY",
+                                               "iconDomain":  "putty.org"
+                                           },
+                                           {
+                                               "name":  "WinSCP",
+                                               "id":  "WinSCP.WinSCP",
+                                               "iconDomain":  "winscp.net"
+                                           },
+                                           {
+                                               "name":  "cURL",
+                                               "id":  "cURL.cURL",
+                                               "iconDomain":  "curl.se"
+                                           },
+                                           {
+                                               "name":  "GitKraken",
+                                               "id":  "Axosoft.GitKraken",
+                                               "iconDomain":  "gitkraken.com"
+                                           },
+                                           {
+                                               "name":  "SourceTree",
+                                               "id":  "Atlassian.Sourcetree",
+                                               "iconDomain":  "sourcetreeapp.com"
+                                           },
+                                           {
+                                               "name":  "Android Studio",
+                                               "id":  "Google.AndroidStudio",
+                                               "iconDomain":  "developer.android.com"
+                                           },
+                                           {
+                                               "name":  "JetBrains Rider",
+                                               "id":  "JetBrains.Rider",
+                                               "iconDomain":  "jetbrains.com"
+                                           },
+                                           {
+                                               "name":  "JetBrains PhpStorm",
+                                               "id":  "JetBrains.PhpStorm",
+                                               "iconDomain":  "jetbrains.com"
+                                           },
+                                           {
+                                               "name":  "JetBrains GoLand",
+                                               "id":  "JetBrains.GoLand",
+                                               "iconDomain":  "jetbrains.com"
+                                           },
+                                           {
+                                               "name":  "JetBrains DataGrip",
+                                               "id":  "JetBrains.DataGrip",
+                                               "iconDomain":  "jetbrains.com"
+                                           },
+                                           {
+                                               "name":  "JetBrains RubyMine",
+                                               "id":  "JetBrains.RubyMine",
+                                               "iconDomain":  "jetbrains.com"
+                                           },
+                                           {
+                                               "name":  "Go Programming Language",
+                                               "id":  "GoLang.Go",
+                                               "iconDomain":  "go.dev"
+                                           },
+                                           {
+                                               "name":  "Rust",
+                                               "id":  "Rustlang.Rustup",
+                                               "iconDomain":  "rust-lang.org"
+                                           },
+                                           {
+                                               "name":  "OpenJDK 21",
+                                               "id":  "Microsoft.OpenJDK.21",
+                                               "iconDomain":  "microsoft.com"
+                                           },
+                                           {
+                                               "name":  "Adoptium Temurin 17",
+                                               "id":  "EclipseAdoptium.Temurin.17.JDK",
+                                               "iconDomain":  "adoptium.net"
+                                           },
+                                           {
+                                               "name":  "DBeaver CE",
+                                               "id":  "DBeaver.DBeaver.Community",
+                                               "iconDomain":  "dbeaver.io"
+                                           },
+                                           {
+                                               "name":  "DataSpell",
+                                               "id":  "JetBrains.DataSpell",
+                                               "iconDomain":  "jetbrains.com"
+                                           },
+                                           {
+                                               "name":  "Visual Studio Code Insiders",
+                                               "id":  "Microsoft.VisualStudioCode.Insiders",
+                                               "iconDomain":  "code.visualstudio.com"
+                                           },
+                                           {
+                                               "name":  "Neovim",
+                                               "id":  "Neovim.Neovim",
+                                               "iconDomain":  "neovim.io"
+                                           },
+                                           {
+                                               "name":  "Helix",
+                                               "id":  "Helix.Helix",
+                                               "iconDomain":  "helix-editor.com"
+                                           },
+                                           {
+                                               "name":  "GitHub CLI",
+                                               "id":  "GitHub.cli",
+                                               "iconDomain":  "cli.github.com"
+                                           },
+                                           {
+                                               "name":  "AWS CLI",
+                                               "id":  "Amazon.AWSCLI",
+                                               "iconDomain":  "aws.amazon.com"
+                                           },
+                                           {
+                                               "name":  "Azure CLI",
+                                               "id":  "Microsoft.AzureCLI",
+                                               "iconDomain":  "microsoft.com"
+                                           },
+                                           {
+                                               "name":  "Terraform",
+                                               "id":  "Hashicorp.Terraform",
+                                               "iconDomain":  "terraform.io"
+                                           },
+                                           {
+                                               "name":  "Kubernetes CLI",
+                                               "id":  "Kubernetes.kubectl",
+                                               "iconDomain":  "kubernetes.io"
+                                           },
+                                           {
+                                               "name":  "NetBeans 21",
+                                               "id":  "Apache.NetBeans",
+                                               "iconDomain":  "netbeans.apache.org"
+                                           },
+                                           {
+                                               "name":  "Qt Creator",
+                                               "id":  "TheQtCompanyLtd.QtCreator",
+                                               "iconDomain":  "qt.io"
+                                           },
+                                           {
+                                               "name":  "CLion",
+                                               "id":  "JetBrains.CLion",
+                                               "iconDomain":  "jetbrains.com"
+                                           },
+                                           {
+                                               "name":  "Visual Studio Professional 2022",
+                                               "id":  "Microsoft.VisualStudio.2022.Professional",
+                                               "iconDomain":  "visualstudio.microsoft.com"
+                                           },
+                                           {
+                                               "name":  "Visual Studio Enterprise 2022",
+                                               "id":  "Microsoft.VisualStudio.2022.Enterprise",
+                                               "iconDomain":  "visualstudio.microsoft.com"
+                                           },
+                                           {
+                                               "name":  "Eclipse IDE for Java Developers",
+                                               "id":  "EclipseFoundation.Eclipse.Java",
+                                               "iconDomain":  "eclipse.org"
+                                           },
+                                           {
+                                               "name":  "Oh My Posh",
+                                               "id":  "JanDeDobbeleer.OhMyPosh",
+                                               "iconDomain":  "ohmyposh.dev"
+                                           }
+                                       ],
+                       "Compression":  [
+                                           {
+                                               "name":  "7-Zip",
+                                               "id":  "7zip.7zip",
+                                               "iconDomain":  "7-zip.org"
+                                           },
+                                           {
+                                               "name":  "7-Zip ZStandard",
+                                               "id":  "mcmilk.7zip-zstd",
+                                               "iconDomain":  "github.com"
+                                           },
+                                           {
+                                               "name":  "PeaZip",
+                                               "id":  "Giorgiotani.Peazip",
+                                               "iconDomain":  "peazip.org"
+                                           },
+                                           {
+                                               "name":  "Bandizip",
+                                               "id":  "Bandisoft.Bandizip",
+                                               "iconDomain":  "bandisoft.com"
+                                           },
+                                           {
+                                               "name":  "WinRAR",
+                                               "id":  "RARLab.WinRAR",
+                                               "iconDomain":  "win-rar.com"
+                                           },
+                                           {
+                                               "name":  "WinZip",
+                                               "id":  "Corel.WinZip",
+                                               "iconDomain":  "winzip.com"
+                                           },
+                                           {
+                                               "name":  "NanaZip",
+                                               "id":  "M2Team.NanaZip",
+                                               "iconDomain":  "github.com"
+                                           }
+                                       ],
+                       "Utilities":  [
+                                         {
+                                             "name":  "Everything Search",
+                                             "id":  "voidtools.Everything",
+                                             "iconDomain":  "voidtools.com"
+                                         },
+                                         {
+                                             "name":  "PowerToys",
+                                             "id":  "Microsoft.PowerToys",
+                                             "iconDomain":  "microsoft.com"
+                                         },
+                                         {
+                                             "name":  "Notepad++",
+                                             "id":  "Notepad++.Notepad++",
+                                             "iconDomain":  "notepad-plus-plus.org"
+                                         },
+                                         {
+                                             "name":  "Flow Launcher",
+                                             "id":  "Flow-Launcher.Flow-Launcher",
+                                             "iconDomain":  "flow-launcher.com"
+                                         },
+                                         {
+                                             "name":  "AutoHotkey",
+                                             "id":  "AutoHotkey.AutoHotkey",
+                                             "iconDomain":  "autohotkey.com"
+                                         },
+                                         {
+                                             "name":  "EarTrumpet",
+                                             "id":  "File-New-Project.EarTrumpet",
+                                             "iconDomain":  "eartrumpet.app"
+                                         },
+                                         {
+                                             "name":  "Ditto Clipboard",
+                                             "id":  "Ditto.Ditto",
+                                             "iconDomain":  "ditto-cp.com"
+                                         },
+                                         {
+                                             "name":  "Rufus",
+                                             "id":  "Rufus.Rufus",
+                                             "iconDomain":  "rufus.ie"
+                                         },
+                                         {
+                                             "name":  "Process Explorer",
+                                             "id":  "Microsoft.Sysinternals.ProcessExplorer",
+                                             "iconDomain":  "microsoft.com"
+                                         },
+                                         {
+                                             "name":  "Process Monitor",
+                                             "id":  "Microsoft.Sysinternals.ProcessMonitor",
+                                             "iconDomain":  "microsoft.com"
+                                         },
+                                         {
+                                             "name":  "TreeSize Free",
+                                             "id":  "JAMSoftware.TreeSize.Free",
+                                             "iconDomain":  "jam-software.com"
+                                         },
+                                         {
+                                             "name":  "Agent Ransack",
+                                             "id":  "Mythicsoft.AgentRansack",
+                                             "iconDomain":  "mythicsoft.com"
+                                         },
+                                         {
+                                             "name":  "WizTree",
+                                             "id":  "AntibodySoftware.WizTree",
+                                             "iconDomain":  "diskanalyzer.com"
+                                         },
+                                         {
+                                             "name":  "Revo Uninstaller",
+                                             "id":  "RevoUninstaller.RevoUninstaller",
+                                             "iconDomain":  "revouninstaller.com"
+                                         },
+                                         {
+                                             "name":  "Bulk Rename Utility",
+                                             "id":  "TGRMNSoftware.BulkRenameUtility",
+                                             "iconDomain":  "bulkrenameutility.co.uk"
+                                         },
+                                         {
+                                             "name":  "Fan Control",
+                                             "id":  "Rem0o.FanControl",
+                                             "iconDomain":  "getfancontrol.com"
+                                         },
+                                         {
+                                             "name":  "MSI Afterburner",
+                                             "id":  "Guru3D.Afterburner",
+                                             "iconDomain":  "msi.com"
+                                         },
+                                         {
+                                             "name":  "HWINFO",
+                                             "id":  "REALiX.HWiNFO",
+                                             "iconDomain":  "hwinfo.com"
+                                         },
+                                         {
+                                             "name":  "ExplorerPatcher",
+                                             "id":  "valinet.ExplorerPatcher",
+                                             "iconDomain":  "github.com"
+                                         },
+                                         {
+                                             "name":  "StartAllBack",
+                                             "id":  "StartIsBack.StartAllBack",
+                                             "iconDomain":  "startallback.com"
+                                         },
+                                         {
+                                             "name":  "Scrcpy",
+                                             "id":  "Genymobile.scrcpy",
+                                             "iconDomain":  "github.com"
+                                         },
+                                         {
+                                             "name":  "Internet Download Manager",
+                                             "id":  "Tonec.InternetDownloadManager",
+                                             "iconDomain":  "internetdownloadmanager.com"
+                                         },
+                                         {
+                                             "name":  "NVCleanstall",
+                                             "id":  "TechPowerUp.NVCleanstall",
+                                             "iconDomain":  "techpowerup.com"
+                                         }
+                                     ],
+                       "System Monitoring":  [
+                                                 {
+                                                     "name":  "CPUID CPU-Z",
+                                                     "id":  "CPUID.CPU-Z",
+                                                     "iconDomain":  "cpuid.com"
+                                                 },
+                                                 {
+                                                     "name":  "CPUID HWMonitor",
+                                                     "id":  "CPUID.HWMonitor",
+                                                     "iconDomain":  "cpuid.com"
+                                                 },
+                                                 {
+                                                     "name":  "TechPowerUp GPU-Z",
+                                                     "id":  "TechPowerUp.GPU-Z",
+                                                     "iconDomain":  "techpowerup.com"
+                                                 },
+                                                 {
+                                                     "name":  "CrystalDiskInfo",
+                                                     "id":  "CrystalDewWorld.CrystalDiskInfo",
+                                                     "iconDomain":  "crystalmark.info"
+                                                 },
+                                                 {
+                                                     "name":  "CrystalDiskMark",
+                                                     "id":  "CrystalDewWorld.CrystalDiskMark",
+                                                     "iconDomain":  "crystalmark.info"
+                                                 },
+                                                 {
+                                                     "name":  "OCCT",
+                                                     "id":  "OCBase.OCCT",
+                                                     "iconDomain":  "ocbase.com"
+                                                 },
+                                                 {
+                                                     "name":  "AIDA64 Extreme",
+                                                     "id":  "FinalWire.AIDA64.Extreme",
+                                                     "iconDomain":  "aida64.com"
+                                                 },
+                                                 {
+                                                     "name":  "Speccy",
+                                                     "id":  "Piriform.Speccy",
+                                                     "iconDomain":  "ccleaner.com"
+                                                 }
+                                             ],
+                       "Security":  [
+                                        {
+                                            "name":  "Bitwarden",
+                                            "id":  "Bitwarden.Bitwarden",
+                                            "iconDomain":  "bitwarden.com"
+                                        },
+                                        {
+                                            "name":  "1Password",
+                                            "id":  "AgileBits.1Password",
+                                            "iconDomain":  "1password.com"
+                                        },
+                                        {
+                                            "name":  "KeePass",
+                                            "id":  "DominikReichl.KeePass",
+                                            "iconDomain":  "keepass.info"
+                                        },
+                                        {
+                                            "name":  "Malwarebytes",
+                                            "id":  "Malwarebytes.Malwarebytes",
+                                            "iconDomain":  "malwarebytes.com"
+                                        },
+                                        {
+                                            "name":  "ClamAV",
+                                            "id":  "Cisco.ClamAV",
+                                            "iconDomain":  "clamav.net"
+                                        },
+                                        {
+                                            "name":  "Dashlane",
+                                            "id":  "Dashlane.Dashlane",
+                                            "iconDomain":  "dashlane.com"
+                                        },
+                                        {
+                                            "name":  "ProtonVPN",
+                                            "id":  "Proton.ProtonVPN",
+                                            "iconDomain":  "protonvpn.com"
+                                        },
+                                        {
+                                            "name":  "Proton Pass",
+                                            "id":  "Proton.ProtonPass",
+                                            "iconDomain":  "proton.me"
+                                        },
+                                        {
+                                            "name":  "KeePassXC",
+                                            "id":  "KeePassXCTeam.KeePassXC",
+                                            "iconDomain":  "keepassxc.org"
+                                        },
+                                        {
+                                            "name":  "VeraCrypt",
+                                            "id":  "IDRIX.VeraCrypt",
+                                            "iconDomain":  "veracrypt.fr"
+                                        },
+                                        {
+                                            "name":  "GlassWire",
+                                            "id":  "GlassWire.GlassWire",
+                                            "iconDomain":  "glasswire.com"
+                                        },
+                                        {
+                                            "name":  "YubiKey Manager",
+                                            "id":  "Yubico.YubikeyManager",
+                                            "iconDomain":  "yubico.com"
+                                        }
+                                    ],
+                       "Networking \u0026 VPN":  [
+                                                     {
+                                                         "name":  "Wireshark",
+                                                         "id":  "WiresharkFoundation.Wireshark",
+                                                         "iconDomain":  "wireshark.org"
+                                                     },
+                                                     {
+                                                         "name":  "OpenVPN",
+                                                         "id":  "OpenVPNTechnologies.OpenVPN",
+                                                         "iconDomain":  "openvpn.net"
+                                                     },
+                                                     {
+                                                         "name":  "WireGuard",
+                                                         "id":  "WireGuard.WireGuard",
+                                                         "iconDomain":  "wireguard.com"
+                                                     },
+                                                     {
+                                                         "name":  "Cloudflare WARP",
+                                                         "id":  "Cloudflare.Warp",
+                                                         "iconDomain":  "cloudflare.com"
+                                                     },
+                                                     {
+                                                         "name":  "NordVPN",
+                                                         "id":  "NordSecurity.NordVPN",
+                                                         "iconDomain":  "nordvpn.com"
+                                                     },
+                                                     {
+                                                         "name":  "ExpressVPN",
+                                                         "id":  "ExpressVPN.ExpressVPN",
+                                                         "iconDomain":  "expressvpn.com"
+                                                     },
+                                                     {
+                                                         "name":  "Mullvad VPN",
+                                                         "id":  "MullvadVPN.MullvadVPN",
+                                                         "iconDomain":  "mullvad.net"
+                                                     },
+                                                     {
+                                                         "name":  "Tailscale",
+                                                         "id":  "Tailscale.Tailscale",
+                                                         "iconDomain":  "tailscale.com"
+                                                     },
+                                                     {
+                                                         "name":  "ZeroTier One",
+                                                         "id":  "ZeroTier.ZeroTierOne",
+                                                         "iconDomain":  "zerotier.com"
+                                                     },
+                                                     {
+                                                         "name":  "MobaXterm",
+                                                         "id":  "Mobatek.MobaXterm",
+                                                         "iconDomain":  "mobatek.net"
+                                                     },
+                                                     {
+                                                         "name":  "SmartFTP",
+                                                         "id":  "SmartSoft.SmartFTP",
+                                                         "iconDomain":  "smartftp.com"
+                                                     },
+                                                     {
+                                                         "name":  "ngrok",
+                                                         "id":  "ngrok.ngrok",
+                                                         "iconDomain":  "ngrok.com"
+                                                     },
+                                                     {
+                                                         "name":  "Nmap",
+                                                         "id":  "Insecure.Nmap",
+                                                         "iconDomain":  "nmap.org"
+                                                     }
+                                                 ],
+                       "Remote Desktop":  [
+                                              {
+                                                  "name":  "TeamViewer",
+                                                  "id":  "TeamViewer.TeamViewer",
+                                                  "iconDomain":  "teamviewer.com"
+                                              },
+                                              {
+                                                  "name":  "AnyDesk",
+                                                  "id":  "AnyDesk.AnyDesk",
+                                                  "iconDomain":  "anydesk.com"
+                                              },
+                                              {
+                                                  "name":  "Parsec",
+                                                  "id":  "Parsec.Parsec",
+                                                  "iconDomain":  "parsec.app"
+                                              },
+                                              {
+                                                  "name":  "NoMachine",
+                                                  "id":  "NoMachine.NoMachine",
+                                                  "iconDomain":  "nomachine.com"
+                                              },
+                                              {
+                                                  "name":  "UltraVNC",
+                                                  "id":  "uvncbvba.UltraVNC",
+                                                  "iconDomain":  "uvnc.com"
+                                              }
+                                          ],
+                       "Virtualization":  [
+                                              {
+                                                  "name":  "Oracle VirtualBox",
+                                                  "id":  "Oracle.VirtualBox",
+                                                  "iconDomain":  "virtualbox.org"
+                                              },
+                                              {
+                                                  "name":  "Sandboxie-Plus",
+                                                  "id":  "Sandboxie.Plus",
+                                                  "iconDomain":  "sandboxie.com"
+                                              },
+                                              {
+                                                  "name":  "VMware Workstation Pro",
+                                                  "id":  "VMware.WorkstationPro",
+                                                  "iconDomain":  "vmware.com"
+                                              },
+                                              {
+                                                  "name":  "QEMU",
+                                                  "id":  "SoftwareFreedomConservancy.QEMU",
+                                                  "iconDomain":  "qemu.org"
+                                              },
+                                              {
+                                                  "name":  "Docker Compose",
+                                                  "id":  "Docker.DockerCompose",
+                                                  "iconDomain":  "docker.com"
+                                              },
+                                              {
+                                                  "name":  "Podman",
+                                                  "id":  "RedHat.Podman",
+                                                  "iconDomain":  "podman.io"
+                                              },
+                                              {
+                                                  "name":  "Multipass",
+                                                  "id":  "Canonical.Multipass",
+                                                  "iconDomain":  "multipass.run"
+                                              },
+                                              {
+                                                  "name":  "Vagrant",
+                                                  "id":  "Hashicorp.Vagrant",
+                                                  "iconDomain":  "vagrantup.com"
+                                              }
+                                          ],
+                       "Gaming":  [
+                                      {
+                                          "name":  "Steam",
+                                          "id":  "Valve.Steam",
+                                          "iconDomain":  "steampowered.com"
+                                      },
+                                      {
+                                          "name":  "Epic Games Launcher",
+                                          "id":  "EpicGames.EpicGamesLauncher",
+                                          "iconDomain":  "epicgames.com"
+                                      },
+                                      {
+                                          "name":  "GOG Galaxy",
+                                          "id":  "GOG.Galaxy",
+                                          "iconDomain":  "gog.com"
+                                      },
+                                      {
+                                          "name":  "Battle.net",
+                                          "id":  "Blizzard.BattleNet",
+                                          "iconDomain":  "battle.net"
+                                      },
+                                      {
+                                          "name":  "Ubisoft Connect",
+                                          "id":  "Ubisoft.Connect",
+                                          "iconDomain":  "ubisoft.com"
+                                      },
+                                      {
+                                          "name":  "EA App",
+                                          "id":  "ElectronicArts.EADesktop",
+                                          "iconDomain":  "ea.com"
+                                      },
+                                      {
+                                          "name":  "itch.io",
+                                          "id":  "itchio.itch",
+                                          "iconDomain":  "itch.io"
+                                      },
+                                      {
+                                          "name":  "Playnite",
+                                          "id":  "Playnite.Playnite",
+                                          "iconDomain":  "playnite.link"
+                                      },
+                                      {
+                                          "name":  "Prism Launcher",
+                                          "id":  "PrismLauncher.PrismLauncher",
+                                          "iconDomain":  "prismlauncher.org"
+                                      },
+                                      {
+                                          "name":  "Elgato Stream Deck",
+                                          "id":  "Elgato.StreamDeck",
+                                          "iconDomain":  "elgato.com"
+                                      }
+                                  ],
+                       "Office \u0026 Productivity":  [
+                                                          {
+                                                              "name":  "LibreOffice",
+                                                              "id":  "TheDocumentFoundation.LibreOffice",
+                                                              "iconDomain":  "libreoffice.org"
+                                                          },
+                                                          {
+                                                              "name":  "Adobe Acrobat Reader",
+                                                              "id":  "Adobe.Acrobat.Reader.64-bit",
+                                                              "iconDomain":  "adobe.com"
+                                                          },
+                                                          {
+                                                              "name":  "Notion",
+                                                              "id":  "Notion.Notion",
+                                                              "iconDomain":  "notion.so"
+                                                          },
+                                                          {
+                                                              "name":  "Obsidian",
+                                                              "id":  "Obsidian.Obsidian",
+                                                              "iconDomain":  "obsidian.md"
+                                                          },
+                                                          {
+                                                              "name":  "Logitech Options",
+                                                              "id":  "Logitech.Options",
+                                                              "iconDomain":  "logitech.com"
+                                                          },
+                                                          {
+                                                              "name":  "WPS Office",
+                                                              "id":  "Kingsoft.WPSOffice",
+                                                              "iconDomain":  "wps.com"
+                                                          },
+                                                          {
+                                                              "name":  "OnlyOffice Desktop",
+                                                              "id":  "ONLYOFFICE.DesktopEditors",
+                                                              "iconDomain":  "onlyoffice.com"
+                                                          },
+                                                          {
+                                                              "name":  "Joplin",
+                                                              "id":  "Joplin.Joplin",
+                                                              "iconDomain":  "joplinapp.org"
+                                                          },
+                                                          {
+                                                              "name":  "Standard Notes",
+                                                              "id":  "StandardNotes.StandardNotes",
+                                                              "iconDomain":  "standardnotes.com"
+                                                          },
+                                                          {
+                                                              "name":  "Evernote",
+                                                              "id":  "Evernote.Evernote",
+                                                              "iconDomain":  "evernote.com"
+                                                          },
+                                                          {
+                                                              "name":  "Microsoft OneDrive",
+                                                              "id":  "Microsoft.OneDrive",
+                                                              "iconDomain":  "onedrive.live.com"
+                                                          },
+                                                          {
+                                                              "name":  "Google Drive",
+                                                              "id":  "Google.GoogleDrive",
+                                                              "iconDomain":  "google.com"
+                                                          },
+                                                          {
+                                                              "name":  "Dropbox",
+                                                              "id":  "Dropbox.Dropbox",
+                                                              "iconDomain":  "dropbox.com"
+                                                          },
+                                                          {
+                                                              "name":  "Foxit Reader",
+                                                              "id":  "Foxit.FoxitReader",
+                                                              "iconDomain":  "foxit.com"
+                                                          },
+                                                          {
+                                                              "name":  "SumatraPDF",
+                                                              "id":  "SumatraPDF.SumatraPDF",
+                                                              "iconDomain":  "sumatrapdfreader.org"
+                                                          },
+                                                          {
+                                                              "name":  "Calibre",
+                                                              "id":  "calibre.calibre",
+                                                              "iconDomain":  "calibre-ebook.com"
+                                                          },
+                                                          {
+                                                              "name":  "Logseq",
+                                                              "id":  "Logseq.Logseq",
+                                                              "iconDomain":  "logseq.com"
+                                                          }
+                                                      ],
+                       "System Cleanup":  [
+                                              {
+                                                  "name":  "CCleaner",
+                                                  "id":  "Piriform.CCleaner",
+                                                  "iconDomain":  "ccleaner.com"
+                                              },
+                                              {
+                                                  "name":  "BleachBit",
+                                                  "id":  "BleachBit.BleachBit",
+                                                  "iconDomain":  "bleachbit.org"
+                                              },
+                                              {
+                                                  "name":  "Wise Disk Cleaner",
+                                                  "id":  "WiseCleaner.WiseDiskCleaner",
+                                                  "iconDomain":  "wisecleaner.com"
+                                              },
+                                              {
+                                                  "name":  "HDCleaner",
+                                                  "id":  "KurtZimmermann.HDCleaner",
+                                                  "iconDomain":  "hdcleaner.com"
+                                              },
+                                              {
+                                                  "name":  "Glary Utilities",
+                                                  "id":  "Glarysoft.GlaryUtilities",
+                                                  "iconDomain":  "glarysoft.com"
+                                              },
+                                              {
+                                                  "name":  "Auslogics Disk Defrag",
+                                                  "id":  "Auslogics.DiskDefrag",
+                                                  "iconDomain":  "auslogics.com"
+                                              },
+                                              {
+                                                  "name":  "Defraggler",
+                                                  "id":  "Piriform.Defraggler",
+                                                  "iconDomain":  "piriform.com"
+                                              }
+                                          ],
+                       "AI Tools":  [
+                                        {
+                                            "name":  "LM Studio",
+                                            "id":  "ElementLabs.LMStudio",
+                                            "iconDomain":  "lmstudio.ai"
+                                        },
+                                        {
+                                            "name":  "Ollama",
+                                            "id":  "Ollama.Ollama",
+                                            "iconDomain":  "ollama.com"
+                                        },
+                                        {
+                                            "name":  "Jan",
+                                            "id":  "Jan.Jan",
+                                            "iconDomain":  "jan.ai"
+                                        },
+                                        {
+                                            "name":  "GPT4All",
+                                            "id":  "Nomic.GPT4All",
+                                            "iconDomain":  "gpt4all.io"
+                                        },
+                                        {
+                                            "name":  "Cursor",
+                                            "id":  "Anysphere.Cursor",
+                                            "iconDomain":  "cursor.sh"
+                                        },
+                                        {
+                                            "name":  "Claude Desktop",
+                                            "id":  "Anthropic.Claude",
+                                            "iconDomain":  "claude.ai"
+                                        },
+                                        {
+                                            "name":  "Perplexity Desktop",
+                                            "id":  "Perplexity.Perplexity",
+                                            "iconDomain":  "perplexity.ai"
+                                        }
+                                    ],
+                       "Database":  [
+                                        {
+                                            "name":  "MySQL Workbench",
+                                            "id":  "Oracle.MySQLWorkbench",
+                                            "iconDomain":  "mysql.com"
+                                        },
+                                        {
+                                            "name":  "pgAdmin 4",
+                                            "id":  "PostgreSQL.pgAdmin",
+                                            "iconDomain":  "pgadmin.org"
+                                        },
+                                        {
+                                            "name":  "SQLite Browser",
+                                            "id":  "DBBrowserForSQLite.DBBrowserForSQLite",
+                                            "iconDomain":  "sqlitebrowser.org"
+                                        },
+                                        {
+                                            "name":  "HeidiSQL",
+                                            "id":  "HeidiSQL.HeidiSQL",
+                                            "iconDomain":  "heidisql.com"
+                                        },
+                                        {
+                                            "name":  "MongoDB Compass",
+                                            "id":  "MongoDB.Compass",
+                                            "iconDomain":  "mongodb.com"
+                                        },
+                                        {
+                                            "name":  "TablePlus",
+                                            "id":  "TablePlus.TablePlus",
+                                            "iconDomain":  "tableplus.com"
+                                        },
+                                        {
+                                            "name":  "Navicat Premium",
+                                            "id":  "PremiumSoft.NavicatPremium",
+                                            "iconDomain":  "navicat.com"
+                                        },
+                                        {
+                                            "name":  "SQL Server Management Studio",
+                                            "id":  "Microsoft.SQLServerManagementStudio",
+                                            "iconDomain":  "microsoft.com"
+                                        }
+                                    ],
+                       "Cloud Storage":  [
+                                             {
+                                                 "name":  "MEGA Sync",
+                                                 "id":  "Mega.MEGASync",
+                                                 "iconDomain":  "mega.io"
+                                             },
+                                             {
+                                                 "name":  "pCloud Drive",
+                                                 "id":  "pCloudAG.pCloud",
+                                                 "iconDomain":  "pcloud.com"
+                                             },
+                                             {
+                                                 "name":  "Sync.com",
+                                                 "id":  "Sync.Sync",
+                                                 "iconDomain":  "sync.com"
+                                             },
+                                             {
+                                                 "name":  "Nextcloud Desktop",
+                                                 "id":  "Nextcloud.NextcloudDesktop",
+                                                 "iconDomain":  "nextcloud.com"
+                                             }
+                                         ],
+                       "Education":  [
+                                         {
+                                             "name":  "Anki",
+                                             "id":  "Anki.Anki",
+                                             "iconDomain":  "apps.ankiweb.net"
+                                         },
+                                         {
+                                             "name":  "Zotero",
+                                             "id":  "DigitalScholar.Zotero",
+                                             "iconDomain":  "zotero.org"
+                                         },
+                                         {
+                                             "name":  "Stellarium",
+                                             "id":  "Stellarium.Stellarium",
+                                             "iconDomain":  "stellarium.org"
+                                         },
+                                         {
+                                             "name":  "GeoGebra Classic",
+                                             "id":  "GeoGebra.Classic",
+                                             "iconDomain":  "geogebra.org"
+                                         },
+                                         {
+                                             "name":  "Scratch Desktop",
+                                             "id":  "MITMediaLab.Scratch.3",
+                                             "iconDomain":  "scratch.mit.edu"
+                                         }
+                                     ],
+                       "System Tools":  [
+                                            {
+                                                "name":  "Chocolatey GUI",
+                                                "id":  "Chocolatey.ChocolateyGUI",
+                                                "iconDomain":  "chocolatey.org"
+                                            },
+                                            {
+                                                "name":  "UniGetUI",
+                                                "id":  "MartiCliment.UniGetUI",
+                                                "iconDomain":  "marticliment.com"
+                                            },
+                                            {
+                                                "name":  "Nilesoft Shell",
+                                                "id":  "Nilesoft.Shell",
+                                                "iconDomain":  "nilesoft.org"
+                                            },
+                                            {
+                                                "name":  "DisplayFusion",
+                                                "id":  "BinaryFortress.DisplayFusion",
+                                                "iconDomain":  "displayfusion.com"
+                                            },
+                                            {
+                                                "name":  "Fences",
+                                                "id":  "Stardock.Fences",
+                                                "iconDomain":  "stardock.com"
+                                            },
+                                            {
+                                                "name":  "Rainmeter",
+                                                "id":  "Rainmeter.Rainmeter",
+                                                "iconDomain":  "rainmeter.net"
+                                            },
+                                            {
+                                                "name":  "QuickLook",
+                                                "id":  "QL-Win.QuickLook",
+                                                "iconDomain":  "pooi.moe"
+                                            },
+                                            {
+                                                "name":  "GlazeWM",
+                                                "id":  "glzr-io.glazewm",
+                                                "iconDomain":  "glzr.io"
+                                            }
+                                        ],
+                       "Graphics \u0026 Design":  [
+                                                      {
+                                                          "name":  "IrfanView",
+                                                          "id":  "IrfanSkiljan.IrfanView",
+                                                          "iconDomain":  "irfanview.com"
+                                                      },
+                                                      {
+                                                          "name":  "XnView MP",
+                                                          "id":  "XnSoft.XnViewMP",
+                                                          "iconDomain":  "xnview.com"
+                                                      },
+                                                      {
+                                                          "name":  "Nomacs",
+                                                          "id":  "nomacs.nomacs",
+                                                          "iconDomain":  "nomacs.org"
+                                                      },
+                                                      {
+                                                          "name":  "ImageGlass",
+                                                          "id":  "DuongDieuPhap.ImageGlass",
+                                                          "iconDomain":  "imageglass.org"
+                                                      },
+                                                      {
+                                                          "name":  "RawTherapee",
+                                                          "id":  "RawTherapee.RawTherapee",
+                                                          "iconDomain":  "rawtherapee.com"
+                                                      },
+                                                      {
+                                                          "name":  "Darktable",
+                                                          "id":  "darktable.darktable",
+                                                          "iconDomain":  "darktable.org"
+                                                      }
+                                                  ],
+                       "Direct Downloads":  [
+                                                {
+                                                    "name":  "PortableApps Platform (Direct)",
+                                                    "id":  "PortableApps.PortableAppsPlatform",
+                                                    "iconDomain":  "portableapps.com",
+                                                    "installer":  "Exe",
+                                                    "downloadUrl":  "https://download3.portableapps.com/portableapps/PortableAppsSetup.exe",
+                                                    "installerArgs":  "/S",
+                                                    "description":  "Example direct URL installer (HTTPS, silent)"
+                                                },
+                                                {
+                                                    "name":  "Sysinternals Suite (Direct ZIP)",
+                                                    "id":  "Microsoft.SysinternalsSuite.Direct",
+                                                    "iconDomain":  "learn.microsoft.com",
+                                                    "installer":  "Exe",
+                                                    "downloadUrl":  "https://download.sysinternals.com/files/SysinternalsSuite.zip",
+                                                    "description":  "Example direct download via HTTPS with hash verification support"
+                                                },
+                                                {
+                                                    "name":  "balenaEtcher",
+                                                    "id":  "balena.Etcher",
+                                                    "iconDomain":  "balena.io"
+                                                }
+                                            ],
+                       "SDKs \u0026 Runtimes":  [
+                                                    {
+                                                        "name":  "Microsoft .NET SDK 8",
+                                                        "id":  "Microsoft.DotNet.SDK.8",
+                                                        "iconDomain":  "microsoft.com"
+                                                    },
+                                                    {
+                                                        "name":  "Microsoft .NET SDK 9",
+                                                        "id":  "Microsoft.DotNet.SDK.9",
+                                                        "iconDomain":  "microsoft.com"
+                                                    },
+                                                    {
+                                                        "name":  "Microsoft .NET Runtime 8",
+                                                        "id":  "Microsoft.DotNet.Runtime.8",
+                                                        "iconDomain":  "microsoft.com"
+                                                    },
+                                                    {
+                                                        "name":  "Microsoft .NET Framework Dev Pack 4.8",
+                                                        "id":  "Microsoft.DotNet.Framework.DeveloperPack_4",
+                                                        "iconDomain":  "microsoft.com"
+                                                    },
+                                                    {
+                                                        "name":  "Oracle JDK 17",
+                                                        "id":  "Oracle.JDK.17",
+                                                        "iconDomain":  "oracle.com"
+                                                    },
+                                                    {
+                                                        "name":  "Oracle JDK 21",
+                                                        "id":  "Oracle.JDK.21",
+                                                        "iconDomain":  "oracle.com"
+                                                    },
+                                                    {
+                                                        "name":  "OpenJDK 17 (Microsoft)",
+                                                        "id":  "Microsoft.OpenJDK.17",
+                                                        "iconDomain":  "microsoft.com"
+                                                    },
+                                                    {
+                                                        "name":  "OpenJDK 21 (Eclipse Temurin 21)",
+                                                        "id":  "EclipseAdoptium.Temurin.21.JDK",
+                                                        "iconDomain":  "adoptium.net"
+                                                    },
+                                                    {
+                                                        "name":  "OpenJDK 11 (Temurin 11)",
+                                                        "id":  "EclipseAdoptium.Temurin.11.JDK",
+                                                        "iconDomain":  "adoptium.net"
+                                                    },
+                                                    {
+                                                        "name":  "OpenJDK 8 (Temurin 8)",
+                                                        "id":  "EclipseAdoptium.Temurin.8.JDK",
+                                                        "iconDomain":  "adoptium.net"
+                                                    },
+                                                    {
+                                                        "name":  "Android SDK Platform Tools",
+                                                        "id":  "Google.PlatformTools",
+                                                        "iconDomain":  "developer.android.com"
+                                                    },
+                                                    {
+                                                        "name":  "Python 3.12",
+                                                        "id":  "Python.Python.3.12",
+                                                        "iconDomain":  "python.org"
+                                                    },
+                                                    {
+                                                        "name":  "Python 3.11",
+                                                        "id":  "Python.Python.3.11",
+                                                        "iconDomain":  "python.org"
+                                                    },
+                                                    {
+                                                        "name":  "Node.js 20 LTS",
+                                                        "id":  "OpenJS.NodeJS",
+                                                        "iconDomain":  "nodejs.org"
+                                                    },
+                                                    {
+                                                        "name":  "Bun Runtime",
+                                                        "id":  "Oven-sh.Bun",
+                                                        "iconDomain":  "bun.sh"
+                                                    },
+                                                    {
+                                                        "name":  "Deno Runtime",
+                                                        "id":  "DenoLand.Deno",
+                                                        "iconDomain":  "deno.com"
+                                                    },
+                                                    {
+                                                        "name":  "PHP 8.3",
+                                                        "id":  "PHP.PHP.8.3",
+                                                        "iconDomain":  "php.net"
+                                                    },
+                                                    {
+                                                        "name":  "Ruby 3.3 (with DevKit)",
+                                                        "id":  "RubyInstallerTeam.RubyWithDevKit.3.3",
+                                                        "iconDomain":  "rubyinstaller.org"
+                                                    },
+                                                    {
+                                                        "name":  "LLVM/Clang 18",
+                                                        "id":  "LLVM.LLVM.18",
+                                                        "iconDomain":  "llvm.org"
+                                                    },
+                                                    {
+                                                        "name":  "CMake 3.29",
+                                                        "id":  "Kitware.CMake",
+                                                        "iconDomain":  "cmake.org"
+                                                    },
+                                                    {
+                                                        "name":  "Ninja Build",
+                                                        "id":  "Ninja-build.Ninja",
+                                                        "iconDomain":  "ninja-build.org"
+                                                    },
+                                                    {
+                                                        "name":  "Unity Hub",
+                                                        "id":  "Unity.UnityHub",
+                                                        "iconDomain":  "unity.com"
+                                                    },
+                                                    {
+                                                        "name":  "Arduino IDE 2",
+                                                        "id":  "ArduinoSA.IDE.stable",
+                                                        "iconDomain":  "arduino.cc"
+                                                    },
+                                                    {
+                                                        "name":  "Windows SDK 10",
+                                                        "id":  "Microsoft.WindowsSDK.10.0.22621",
+                                                        "iconDomain":  "developer.microsoft.com"
+                                                    },
+                                                    {
+                                                        "name":  "BellSoft Liberica JDK 17",
+                                                        "id":  "BellSoft.LibericaJDK.17",
+                                                        "iconDomain":  "bell-sw.com"
+                                                    },
+                                                    {
+                                                        "name":  "BellSoft Liberica JDK 21",
+                                                        "id":  "BellSoft.LibericaJDK.21",
+                                                        "iconDomain":  "bell-sw.com"
+                                                    },
+                                                    {
+                                                        "name":  "Amazon Corretto JDK 17",
+                                                        "id":  "Amazon.Corretto.17.JDK",
+                                                        "iconDomain":  "aws.amazon.com"
+                                                    },
+                                                    {
+                                                        "name":  "Amazon Corretto JDK 21",
+                                                        "id":  "Amazon.Corretto.21.JDK",
+                                                        "iconDomain":  "aws.amazon.com"
+                                                    },
+                                                    {
+                                                        "name":  "Eclipse Temurin JRE 17",
+                                                        "id":  "EclipseAdoptium.Temurin.17.JRE",
+                                                        "iconDomain":  "adoptium.net"
+                                                    },
+                                                    {
+                                                        "name":  "Eclipse Temurin JRE 21",
+                                                        "id":  "EclipseAdoptium.Temurin.21.JRE",
+                                                        "iconDomain":  "adoptium.net"
+                                                    },
+                                                    {
+                                                        "name":  "Rust (MSVC toolchain)",
+                                                        "id":  "Rustlang.Rust.MSVC",
+                                                        "iconDomain":  "rust-lang.org"
+                                                    }
+                                                ]
+                   },
+    "schemaVersion":  1,
+    "catalogVersion": "1.10.0"
+}
